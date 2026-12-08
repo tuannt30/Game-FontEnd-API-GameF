@@ -1,5 +1,6 @@
 import { Barlow, Barlow_Condensed } from "next/font/google";
 import Link from "next/link";
+import NavLinks from "../components/NavLinks";
 import "./globals.css";
 
 const barlow = Barlow({
@@ -30,20 +31,7 @@ export default function RootLayout({ children }) {
             <Link href="/" style={{ fontSize: "1.5rem", fontWeight: "700", fontFamily: "var(--font-family-condensed)", color: "var(--color-accent)" }}>
               Chronicles of Valoria
             </Link>
-            <nav style={{ display: "flex", gap: "1.5rem", alignItems: "center", flexWrap: "wrap" }}>
-              <Link href="/#lop" style={{ color: "var(--color-text-main)", fontWeight: "500" }}>
-                Ba lớp
-              </Link>
-              <Link href="/dang-nhap" style={{ color: "var(--color-text-main)", fontWeight: "500" }}>
-                Đăng nhập
-              </Link>
-              <Link href="/dang-ky" style={{ color: "var(--color-text-main)", fontWeight: "500" }}>
-                Đăng ký
-              </Link>
-              <Link href="/tai-khoan" style={{ backgroundColor: "var(--color-primary)", color: "#fff", padding: "0.5rem 1rem", borderRadius: "var(--border-radius)", fontWeight: "600" }}>
-                Tài khoản
-              </Link>
-            </nav>
+            <NavLinks />
           </div>
         </header>
 
@@ -57,8 +45,8 @@ export default function RootLayout({ children }) {
             </div>
             <div style={{ display: "flex", gap: "1.5rem", fontSize: "0.95rem" }}>
               <Link href="/dang-nhap">Đăng nhập</Link>
-              <Link href="/dang-ky">Đăng ký</Link>
               <Link href="/tai-khoan">Tài khoản</Link>
+              <Link href="/nap-tien">Nạp tiền</Link>
               <Link href="/nguon-anh">Nguồn ảnh</Link>
             </div>
           </div>
